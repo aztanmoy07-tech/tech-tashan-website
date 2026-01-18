@@ -1,2 +1,2 @@
-# tech-tashan-website
+# service-sync-website
 making websites 
